@@ -59,3 +59,10 @@ Packets dropped:	1
              
 Completed 2 action(s).
 ````
+
+## For developers only
+
+To generate the documentation for the source code, to help you fix/improve it, from the top-level directory:  
+`stack haddock`
+
+**Warning: This may take quite a while, if you've never generated the documentation for the standard libraries.**
