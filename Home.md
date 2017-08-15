@@ -1,5 +1,7 @@
 # Welcome to the P4 wiki!
 
+**Current release: _v0.3_**
+
 The GitHub repository associated with this wiki contains code for modeling P4-programmable switches, at the architectural level. Currently, the only thing here is a purely behavioral P4 interpreter. This interpreter can be used to test abstract P4 scripts, by watching what happens to data packets moving through the model.
 
 ## Quick start instructions:
@@ -7,7 +9,7 @@ The GitHub repository associated with this wiki contains code for modeling P4-pr
 1. If you haven't already, install [Stack](https://haskell-lang.org/get-started).
 2. Fork/clone this repository.
 3. From within the top level of the resultant folder, execute:  
-    `stack build :switch-examples`
+    `stack test`
 4. To add your own tests, add to the example code in `test/Examples.hs`, adding additional entries to the list in *main*, to exercise your new code. (Feel free to comment out those you've lost interest in.)
 
 ## Example output:
