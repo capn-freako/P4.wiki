@@ -66,3 +66,6 @@ To generate the documentation for the source code, to help you fix/improve it, f
 `stack haddock`
 
 **Warning: This may take quite a while, if you've never generated the documentation for the standard libraries.**
+
+You'll find the resultant HTML documentation root at:  
+`.stackwork/install/<platform>/<resolver>/<GHC ver.>/doc/index.html`
