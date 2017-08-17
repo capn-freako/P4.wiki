@@ -1,6 +1,6 @@
 # Welcome to the P4 wiki!
 
-**Current release: _v0.4_**
+**Current release: _v0.5_**
 
 The GitHub repository associated with this wiki contains code for modeling P4-programmable switches, at the architectural level. Currently, the only thing here is a purely behavioral P4 interpreter. This interpreter can be used to test abstract P4 scripts, by watching what happens to data packets moving through the model.
 
@@ -15,21 +15,10 @@ The GitHub repository associated with this wiki contains code for modeling P4-pr
 ## Example output:
 
 ````
-Davids-Air-2:P4 dbanas$ stack build :switch-examples
-p4-switch-0.1.0.0: unregistering (local file changes: src/Language/P4/Interp.hs)
-p4-switch-0.1.0.0: build (lib + test)
-Preprocessing library p4-switch-0.1.0.0...
-[1 of 1] Compiling Language.P4.Interp ( src/Language/P4/Interp.hs, .stack-work/dist/x86_64-osx/Cabal-1.24.2.0/build/Language/P4/Interp.o )
-Preprocessing test suite 'switch-examples' for p4-switch-0.1.0.0...
-[1 of 1] Compiling Main             ( test/Examples.hs, .stack-work/dist/x86_64-osx/Cabal-1.24.2.0/build/switch-examples/switch-examples-tmp/Main.o ) [Language.P4.Interp changed]
-Linking .stack-work/dist/x86_64-osx/Cabal-1.24.2.0/build/switch-examples/switch-examples ...
-p4-switch-0.1.0.0: copy/register
-Installing library in
-/Users/dbanas/Documents/Projects/P4/.stack-work/install/x86_64-osx/lts-9.0/8.0.2/lib/x86_64-osx-ghc-8.0.2/p4-switch-0.1.0.0-7GOgRetSd7nBppl3ZWFMVW
-Registering p4-switch-0.1.0.0...
-p4-switch-0.1.0.0: test (suite: switch-examples)
-             
-Progress: 1/2
+Davids-Air-2:P4 dbanas$ stack test
+{snip}
+Testing dummy...
+	Hello, World!
 Testing simple...
 Output packets (2):
 Packet:
@@ -43,21 +32,25 @@ Packet:
 	Payload size:		10
 
 Packet:
-	In port:		1
-	Out port:		0
+	In port:		2
+	Out port:		1
 	VLAN ID:		0
 	Dropped:		True
-	Source MAC Addr:	82
-	Destination MAC Addr:	83
+	Source MAC Addr:	83
+	Destination MAC Addr:	82
 	Ethernet type:		NMB
 	Payload size:		10
 
 Final switch state:
 Packets lost:		0
 Packets dropped:	1
+Packets matched:	1
+Table hits:		fromList [(0,1)]
+Port MAC addresses:	fromList [(1,82),(2,83)]
 
-             
-Completed 2 action(s).
+Testing test...
+Final switch state: PASS
+Packet comparison results: All match.
 ````
 
 ## For developers only
