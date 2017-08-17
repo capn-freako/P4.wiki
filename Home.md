@@ -1,6 +1,6 @@
 # Welcome to the P4 wiki!
 
-**Current release: _v0.5_**
+**Current release: _v0.6_**
 
 The GitHub repository associated with this wiki contains code for modeling P4-programmable switches, at the architectural level. Currently, the only thing here is a purely behavioral P4 interpreter. This interpreter can be used to test abstract P4 scripts, by watching what happens to data packets moving through the model.
 
@@ -49,6 +49,9 @@ Table hits:		fromList [(0,1)]
 Port MAC addresses:	fromList [(1,82),(2,83)]
 
 Testing test...
+Final switch state: PASS
+Packet comparison results: All match.
+Testing test1...
 Final switch state: PASS
 Packet comparison results: All match.
 ````
