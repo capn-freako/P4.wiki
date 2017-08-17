@@ -1,6 +1,6 @@
 # Welcome to the P4 wiki!
 
-**Current release: _v0.3_**
+**Current release: _v0.4_**
 
 The GitHub repository associated with this wiki contains code for modeling P4-programmable switches, at the architectural level. Currently, the only thing here is a purely behavioral P4 interpreter. This interpreter can be used to test abstract P4 scripts, by watching what happens to data packets moving through the model.
 
